@@ -1,0 +1,70 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# IntelliJ IDEA
+.idea/
+.vscode/
+
+# Log files
+*.log
+logs/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Spring Boot devtools
+**/target/classes/
+!**/src/main/**/target/classes/
+!**/src/test/**/target/classes/
+!**/src/test/**/target/classes/org/example/test/
+!**/src/test/**/target/classes/org/example/test/
+!**/src/test/**/target/classes/org/example/test/
+!**/src/test/**/target/classes/org/example/test/
+!**/src/test/**/target/classes/org/example/test/
+!**/src/test/**/target/classes/org/example/test/
+
+# Other temporary files
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.class
+
+# IDE-specific directories
+.idea/
+.gradle/
+.project/
+.settings/
+.classpath
+*.iml
+*.iws
+*.ipr
+.vscode/
+# Application properties
+src/main/resources/application.properties
+
+# Application configuration
+# Do NOT commit sensitive information like database passwords!
+# You might need to add other files here if they contain sensitive data.
+# For example:
+# src/main/resources/application.properties
+# src/main/resources/application.yml
